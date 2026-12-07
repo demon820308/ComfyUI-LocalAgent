@@ -1,0 +1,10 @@
+# Local user config (API keys) & SQLite chat history
+data/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+.DS_Store

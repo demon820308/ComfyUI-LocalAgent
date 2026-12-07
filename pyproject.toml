@@ -1,0 +1,18 @@
+[project]
+name = "comfyui-localagent"
+description = "Local backend for ComfyUI's built-in Agent panel with OpenAI-compatible & Anthropic APIs, real-time Yjs CRDT canvas editing, SQLite persistence, and custom skills."
+version = "1.0.0"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = ["httpx", "pycrdt"]
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/demon820308/ComfyUI-LocalAgent"
+Issues = "https://github.com/demon820308/ComfyUI-LocalAgent/issues"
+
+[tool.comfy]
+PublisherId = "demon820308"
+DisplayName = "ComfyUI LocalAgent"
+Icon = ""
